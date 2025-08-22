@@ -1,12 +1,35 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Quiz App
 
-Currently, two official plugins are available:
+App UI
+![alt MCQ_question](<Screenshot 2025-08-22 174022.png>)
+![alt Result](<Screenshot 2025-08-22 174037.png>)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+OVERVIEW
 
-## Expanding the ESLint configuration
+A simple interactive quiz application built with React that allows users to test their knowledge with multiple-choice questions.
+The app highlights correct and incorrect answers, tracks the score, and shows the final result with an option to reset and play again.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+Features
+Multiple-choice questions (MCQs) loaded from a JSON file.
+Real-time answer validation (correct → green, wrong → red).
+Prevents multiple answers for the same question.
+Next button to navigate between questions.
+Final score display at the end of the quiz. Reset button to restart the quiz.
+Clean and responsive UI with custom CSS styling.
+
+
+Tech Stack
+React.js – component-based UI
+CSS3 – for styling and effects
+JavaScript (ES6+) – quiz logic and state management
+useState & useRef Hooks – State and DOM manipulation
+
+Future Enhancements
+Add timer for each question.
+Fetch questions dynamically from an API.
+Add difficulty levels & categories.
+Store high scores using local storage.
+
